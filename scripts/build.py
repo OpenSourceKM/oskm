@@ -175,7 +175,8 @@ def render_llms_txt(root: dict, all_nodes: list[dict]) -> str:
         "",
         "## 相关入口",
         "- 开源术语表（含 113 条权威出处）：https://github.com/OpenSourceKM/glossary",
-        "- 超级列表：https://github.com/OpenSourceKM/list-of-list",
+        "- 精选资源列表（118 条经核验资源，含开放 AI 四类清单）：https://github.com/OpenSourceKM/list-of-list",
+        "- 精选资源列表 Agent 索引：https://raw.githubusercontent.com/OpenSourceKM/list-of-list/main/llms.txt",
         "- 组织官网与参与指南：https://OpenSourceKM.github.io",
         "",
     ]

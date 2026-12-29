@@ -34,7 +34,7 @@ cd map && npm install && npm run build   # 生成思维导图 HTML（map/index.h
 - 大模型时代新增两条横切维度：**开放 AI 与开放模型**、**AI 时代的开源治理与生态**；
 - 与配套仓库协同：
   - [开源术语表 glossary](https://github.com/OpenSourceKM/glossary)（113 条术语，统一数据源 + 权威出处）
-  - [超级列表 list-of-list](https://github.com/OpenSourceKM/list-of-list)
+  - [精选资源列表 list-of-list](https://github.com/OpenSourceKM/list-of-list)（118 条经核验精选资源，含开放 AI 四类清单与机器可读 JSON）
 
 ## 3 OSKM 框架
 
