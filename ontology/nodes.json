@@ -1,0 +1,297 @@
+{
+  "schema_version": "1.0",
+  "title": "OSKM 开源知识地图本体",
+  "description": "OSKM 结构化本体：以稳定 ID 组织角色、知识领域、知识主题与权威资源，并作为思维导图、Markdown 视图与 Agent 入口的单一数据源。",
+  "license": "CC-BY-SA-4.0",
+  "source_of_truth": true,
+  "root": {
+    "id": "oskm",
+    "zh": "OSKM 开源知识地图",
+    "summary": "通过开放协作维护的开源领域公共知识地图，覆盖个人与组织学习、研究、使用、贡献开源及制定开源战略所需的知识领域与资源。",
+    "status": "curated",
+    "resources": [
+      {
+        "title": "OSKM 项目说明",
+        "url": "https://github.com/OpenSourceKM/oskm",
+        "type": "project"
+      },
+      {
+        "title": "OSKM 开源术语表（113 条，含权威出处）",
+        "url": "https://github.com/OpenSourceKM/glossary",
+        "type": "knowledge-base"
+      },
+      {
+        "title": "OSKM 超级列表",
+        "url": "https://github.com/OpenSourceKM/list-of-list",
+        "type": "knowledge-base"
+      },
+      {
+        "title": "OSKM 组织官网",
+        "url": "https://OpenSourceKM.github.io",
+        "type": "site"
+      }
+    ],
+    "children": [
+      {
+        "id": "roles",
+        "zh": "角色",
+        "summary": "按个人、企业、基金会、社区、服务商、教育科研机构与政府等角色梳理开源相关用例，是 OSKM 归纳知识领域与主题的起点。",
+        "status": "curated",
+        "resources": [
+          {
+            "title": "GitHub Open Source Guides（面向不同角色）",
+            "url": "https://opensource.guide/",
+            "type": "guide"
+          }
+        ],
+        "children": [
+          { "id": "roles.individual", "zh": "个人", "status": "seed", "resources": [], "children": [
+            { "id": "roles.individual.indie-developer", "zh": "独立开发者", "status": "seed", "resources": [], "children": [] },
+            { "id": "roles.individual.enterprise-developer", "zh": "企业内的开发者", "status": "seed", "resources": [], "children": [] },
+            { "id": "roles.individual.non-technical", "zh": "非技术人才", "status": "seed", "resources": [], "children": [] },
+            { "id": "roles.individual.general-public", "zh": "大众", "status": "seed", "resources": [], "children": [] },
+            { "id": "roles.individual.youth", "zh": "少年儿童", "status": "seed", "resources": [], "children": [] },
+            { "id": "roles.individual.adult", "zh": "成年人", "status": "seed", "resources": [], "children": [] },
+            { "id": "roles.individual.model-publisher", "zh": "模型与数据集发布者", "status": "curated", "resources": [], "children": [] }
+          ] },
+          { "id": "roles.enterprise", "zh": "企业", "status": "seed", "resources": [], "children": [
+            { "id": "roles.enterprise.governance", "zh": "企业开源治理", "status": "seed", "resources": [], "children": [] },
+            { "id": "roles.enterprise.ospo", "zh": "OSPO", "status": "seed", "resources": [], "children": [] },
+            { "id": "roles.enterprise.ai-governance", "zh": "AI 治理与合规团队", "status": "curated", "resources": [], "children": [] }
+          ] },
+          { "id": "roles.foundation", "zh": "基金会", "status": "seed", "resources": [], "children": [] },
+          { "id": "roles.media-community", "zh": "媒体与社区", "status": "seed", "resources": [], "children": [] },
+          { "id": "roles.service-provider", "zh": "开源生态服务提供商", "status": "seed", "resources": [], "children": [] },
+          { "id": "roles.education", "zh": "教育研究机构", "status": "seed", "resources": [], "children": [] },
+          { "id": "roles.government", "zh": "政府机构", "status": "seed", "resources": [], "children": [] },
+          { "id": "roles.third-party", "zh": "其他三方机构", "status": "seed", "resources": [], "children": [] }
+        ]
+      },
+      {
+        "id": "understand",
+        "zh": "认识与理解开源",
+        "summary": "从历史、文化、许可证、开发模式、商业化、组织管理与多学科视角理解开放式协作。",
+        "status": "curated",
+        "resources": [
+          { "title": "OSI Open Source Definition", "url": "https://opensource.org/osd", "type": "standard" },
+          { "title": "GNU Free Software Definition", "url": "https://www.gnu.org/philosophy/free-sw.html", "type": "standard" }
+        ],
+        "children": [
+          { "id": "understand.history", "zh": "开源历史", "status": "seed", "resources": [], "children": [] },
+          { "id": "understand.culture", "zh": "开源文化", "status": "seed", "resources": [], "children": [] },
+          { "id": "understand.license", "zh": "开源许可证", "status": "curated", "resources": [
+            { "title": "OSI Approved Licenses", "url": "https://opensource.org/licenses", "type": "reference" },
+            { "title": "SPDX License List", "url": "https://spdx.org/licenses/", "type": "reference" }
+          ], "children": [] },
+          { "id": "understand.dev-model", "zh": "开源开发模式", "status": "seed", "resources": [], "children": [] },
+          { "id": "understand.commercialization", "zh": "开源与商业化", "status": "seed", "resources": [], "children": [] },
+          { "id": "understand.org-management", "zh": "开源与组织管理", "status": "seed", "resources": [], "children": [] },
+          { "id": "understand.innovation", "zh": "开源与创新", "status": "seed", "resources": [], "children": [] },
+          { "id": "understand.interdisciplinary", "zh": "社会学、人类学、教育学、经济学视角的开源", "status": "seed", "resources": [], "children": [] }
+        ]
+      },
+      {
+        "id": "use",
+        "zh": "使用开源",
+        "summary": "在合规、成本可控的前提下选择、集成与维护开源组件与开放模型。",
+        "status": "curated",
+        "resources": [
+          { "title": "OSPO Alliance 良善治理手册（GGI v1.3，含简体中文）", "url": "https://ospo-alliance.org/ggi", "type": "handbook" }
+        ],
+        "children": [
+          { "id": "use.compliance", "zh": "开源合规", "status": "curated", "resources": [
+            { "title": "OpenChain Specification", "url": "https://www.openchainproject.org/", "type": "standard" }
+          ], "children": [] },
+          { "id": "use.license", "zh": "开源许可证", "status": "seed", "resources": [], "children": [] },
+          { "id": "use.cost", "zh": "开源的使用成本", "status": "seed", "resources": [], "children": [] }
+        ]
+      },
+      {
+        "id": "contribute",
+        "zh": "参与贡献和支持开源",
+        "summary": "以代码与非代码方式参与上游项目，实践上游优先、技术债务管理与开源布道。",
+        "status": "curated",
+        "resources": [
+          { "title": "GitHub Open Source Guides: How to Contribute", "url": "https://opensource.guide/how-to-contribute/", "type": "guide" }
+        ],
+        "children": [
+          { "id": "contribute.upstream-first", "zh": "上游优先 Upstream First", "status": "seed", "resources": [], "children": [] },
+          { "id": "contribute.tech-debt", "zh": "管理技术债务", "status": "seed", "resources": [], "children": [] },
+          { "id": "contribute.cost-sharing", "zh": "同行成本分摊", "status": "seed", "resources": [], "children": [] },
+          { "id": "contribute.non-code", "zh": "非代码贡献", "status": "seed", "resources": [], "children": [] },
+          { "id": "contribute.evangelism", "zh": "开源技术布道", "status": "seed", "resources": [], "children": [] },
+          { "id": "contribute.sustainability", "zh": "维护者可持续性与资助", "status": "curated", "resources": [
+            { "title": "OSI: The AI Era Arcs Toward Openness（开源模型经济与维护者压力）", "url": "https://opensource.org/?p=439090", "type": "report" }
+          ], "children": [] }
+        ]
+      },
+      {
+        "id": "build",
+        "zh": "发起开源项目，建设开源社区与生态",
+        "summary": "从立项、治理、行为准则到社区成长与生态协作的完整路径。",
+        "status": "seed",
+        "resources": [
+          { "title": "GitHub Open Source Guides: Starting and Growing", "url": "https://opensource.guide/starting-a-project/", "type": "guide" }
+        ],
+        "children": []
+      },
+      {
+        "id": "business",
+        "zh": "开源与商业",
+        "summary": "开源项目的商业化路径、开放核心边界与可持续资金机制。",
+        "status": "seed",
+        "resources": [],
+        "children": [
+          { "id": "business.model", "zh": "开源商业模式", "status": "seed", "resources": [], "children": [] }
+        ]
+      },
+      {
+        "id": "security",
+        "zh": "开源安全",
+        "summary": "开源组件与 AI 供应链的漏洞治理、物料清单与风险响应。",
+        "status": "curated",
+        "resources": [
+          { "title": "OpenSSF", "url": "https://openssf.org/", "type": "organization" },
+          { "title": "CISA: Software Bill of Materials (SBOM)", "url": "https://www.cisa.gov/topics/information-communications-technology-supply-chain-security/sbom", "type": "reference" }
+        ],
+        "children": [
+          { "id": "security.supply-chain", "zh": "开源供应链", "status": "curated", "resources": [
+            { "title": "2026 Minimum Elements for an SBOM (CISA)", "url": "https://www.cisa.gov/resources-tools/resources/2026-minimum-elements-software-bill-materials-sbom", "type": "standard" }
+          ], "children": [] },
+          { "id": "security.orgs", "zh": "相关组织", "status": "seed", "resources": [], "children": [] }
+        ]
+      },
+      {
+        "id": "legal",
+        "zh": "开源法律与知识产权",
+        "summary": "版权、专利、许可证兼容性、贡献协议与典型法律案例。",
+        "status": "curated",
+        "resources": [
+          { "title": "GNU GPL FAQ", "url": "https://www.gnu.org/licenses/gpl-faq.html", "type": "reference" },
+          { "title": "Developer Certificate of Origin", "url": "https://developercertificate.org/", "type": "standard" }
+        ],
+        "children": [
+          { "id": "legal.license", "zh": "开源许可证", "status": "seed", "resources": [], "children": [] },
+          { "id": "legal.cases", "zh": "开源法律案例", "status": "seed", "resources": [], "children": [] }
+        ]
+      },
+      {
+        "id": "technology",
+        "zh": "开源技术、标准与规范",
+        "summary": "开源技术栈与相关标准规范的横向覆盖；其中 AI 相关治理与开放模型部分参见「开放 AI 与开放模型」维度。",
+        "status": "seed",
+        "resources": [],
+        "children": [
+          { "id": "technology.os", "zh": "操作系统 Linux", "status": "seed", "resources": [], "children": [] },
+          { "id": "technology.network", "zh": "网络与通信", "status": "seed", "resources": [], "children": [] },
+          { "id": "technology.lang", "zh": "编程语言与框架", "status": "seed", "resources": [], "children": [] },
+          { "id": "technology.swe", "zh": "软件工程", "status": "seed", "resources": [], "children": [] },
+          { "id": "technology.storage", "zh": "存储与数据库技术", "status": "seed", "resources": [], "children": [] },
+          { "id": "technology.ai-data", "zh": "AI 人工智能与大数据技术", "status": "curated", "resources": [], "children": [] },
+          { "id": "technology.cloud-native", "zh": "云原生", "status": "seed", "resources": [], "children": [] },
+          { "id": "technology.devops", "zh": "运维与 DevOps", "status": "seed", "resources": [], "children": [] },
+          { "id": "technology.security", "zh": "安全", "status": "seed", "resources": [], "children": [] },
+          { "id": "technology.iot", "zh": "物联网", "status": "seed", "resources": [], "children": [] },
+          { "id": "technology.media", "zh": "音视频与多媒体", "status": "seed", "resources": [], "children": [] },
+          { "id": "technology.blockchain", "zh": "区块链", "status": "seed", "resources": [], "children": [] },
+          { "id": "technology.hardware", "zh": "开源硬件与嵌入式", "status": "seed", "resources": [], "children": [] },
+          { "id": "technology.enterprise", "zh": "企业应用", "status": "seed", "resources": [], "children": [] }
+        ]
+      },
+      {
+        "id": "culture",
+        "zh": "开源轶事与周边",
+        "summary": "开源人物、故事、影视、艺术与公益等文化层面内容。",
+        "status": "seed",
+        "resources": [],
+        "children": [
+          { "id": "culture.stories", "zh": "开源故事与人物", "status": "seed", "resources": [], "children": [] },
+          { "id": "culture.art", "zh": "开源影视与艺术作品", "status": "seed", "resources": [], "children": [] },
+          { "id": "culture.non-tech", "zh": "开源与非技术", "status": "seed", "resources": [], "children": [] },
+          { "id": "culture.charity", "zh": "开源与公益", "status": "seed", "resources": [], "children": [] }
+        ]
+      },
+      {
+        "id": "open-ai",
+        "zh": "开放 AI 与开放模型（AI 横切维度）",
+        "summary": "面向大模型时代的横切知识领域：什么是开源 AI、开放权重与开源 AI 的边界、模型与数据集透明化、开放模型生态与经济。",
+        "status": "curated",
+        "resources": [
+          { "title": "OSI Open Source AI Definition 1.0", "url": "https://opensourceorg.github.io/ai/", "type": "standard" },
+          { "title": "OSI: The AI Era Arcs Toward Openness（2026 年开放 AI 趋势综述）", "url": "https://opensource.org/?p=439090", "type": "report" }
+        ],
+        "children": [
+          { "id": "open-ai.definition", "zh": "开源 AI 定义 OSAID 1.0", "summary": "四项自由延伸到 AI 系统；要求模型权重与参数、构建与训练代码、完整训练数据或足以复现的数据信息。", "status": "curated", "resources": [
+            { "title": "OSI Open Source AI Definition 1.0", "url": "https://opensourceorg.github.io/ai/", "type": "standard" },
+            { "title": "OSI: Report from OSS EU 2025 and AI_dev（OSAID 实践与争议）", "url": "https://opensource.org/blog/report-from-oss-eu-2025-and-ai_dev-whats-next-for-osaid", "type": "report" }
+          ], "children": [] },
+          { "id": "open-ai.weights", "zh": "开放权重 vs 开源 AI", "summary": "公布权重只是必要条件而非充分条件；须核查训练代码、数据信息及用途限制，识别开源洗白（Openwashing）。", "status": "curated", "resources": [
+            { "title": "OSI Press Mentions（2026 年 open-weight 与 open source 争论）", "url": "https://opensource.org/press-mentions", "type": "reference" }
+          ], "children": [] },
+          { "id": "open-ai.data-info", "zh": "训练数据与数据信息", "summary": "在隐私、版权约束下通过数据信息实现可复现性与下游合规核验。", "status": "curated", "resources": [
+            { "title": "Datasheets for Datasets (arXiv:1803.09010)", "url": "https://arxiv.org/abs/1803.09010", "type": "paper" },
+            { "title": "MLCommons Croissant", "url": "https://github.com/mlcommons/croissant", "type": "standard" }
+          ], "children": [] },
+          { "id": "open-ai.doc", "zh": "模型卡与数据集说明书", "summary": "以结构化文档披露预期用途、分群体评测、数据来源与使用限制。", "status": "curated", "resources": [
+            { "title": "Model Cards for Model Reporting (arXiv:1810.03993)", "url": "https://arxiv.org/abs/1810.03993", "type": "paper" }
+          ], "children": [] },
+          { "id": "open-ai.license", "zh": "模型与数据集许可", "summary": "权重许可、训练数据许可与用途限制之间的相互作用，以及 SPDX 3.0 对 AI 模型与数据集的表达。", "status": "curated", "resources": [
+            { "title": "SPDX Specifications", "url": "https://spdx.dev/specifications/", "type": "standard" }
+          ], "children": [] },
+          { "id": "open-ai.fine-tuning", "zh": "微调、蒸馏与派生模型", "summary": "派生模型的许可继承、 attribution 与再分发义务。", "status": "seed", "resources": [], "children": [] },
+          { "id": "open-ai.eval", "zh": "评测、透明性与可复现性", "summary": "基准、评测污染与开放科学复现机制。", "status": "seed", "resources": [], "children": [] },
+          { "id": "open-ai.economics", "zh": "开放模型生态与经济", "summary": "成本性能优势、token 使用量与收入分配失衡、维护者可持续性与算力资助。", "status": "curated", "resources": [
+            { "title": "Mozilla State of Open Source AI（经 OSI 2026 综述引用）", "url": "https://opensource.org/?p=439090", "type": "report" }
+          ], "children": [] }
+        ]
+      },
+      {
+        "id": "ai-governance",
+        "zh": "AI 时代的开源治理与生态（AI 横切维度）",
+        "summary": "OSPO 与组织治理如何扩展到 AI：监管合规、AI 供应链、生成式代码、数字主权与 Agent 化运营。",
+        "status": "curated",
+        "resources": [
+          { "title": "OSPO Alliance 2026 路线图（战略价值、数字主权、Augmented OSPO）", "url": "https://ospo-alliance.org/news/20261017_quarterly_q3_update_recap", "type": "report" }
+        ],
+        "children": [
+          { "id": "ai-governance.regulatory", "zh": "AI 监管与开源豁免", "summary": "EU AI Act 第 2(12) 条对自由和开源许可 AI 系统的豁免边界、高风险场景与通用 AI 模型义务。", "status": "curated", "resources": [
+            { "title": "Regulation (EU) 2024/1689 (EU AI Act)", "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj", "type": "law" }
+          ], "children": [] },
+          { "id": "ai-governance.risk", "zh": "AI 风险管理与可信度", "summary": "NIST AI RMF 的 GOVERN / MAP / MEASURE / MANAGE 与生成式 AI 专篇。", "status": "curated", "resources": [
+            { "title": "NIST AI 100-1 AI RMF 1.0", "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf", "type": "standard" },
+            { "title": "NIST AI 600-1 Generative AI Profile", "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf", "type": "standard" }
+          ], "children": [] },
+          { "id": "ai-governance.ospo", "zh": "OSPO 的 AI 化", "summary": "OSPO 在 AI 技术选型前介入治理、参与 AI 政策制定，并用 AI Agent 自动化合规与文档核查。", "status": "curated", "resources": [
+            { "title": "OSPO Alliance Good Governance Handbook", "url": "https://ospo-alliance.org/ggi", "type": "handbook" }
+          ], "children": [] },
+          { "id": "ai-governance.supply-chain", "zh": "AI 软件物料清单与溯源", "summary": "SBOM / AI BOM、SPDX 3.0、CycloneDX、PURL 与 VEX 在模型与依赖治理中的应用。", "status": "curated", "resources": [
+            { "title": "Package URL Specification", "url": "https://github.com/package-url/purl-spec", "type": "standard" },
+            { "title": "CycloneDX Specification", "url": "https://github.com/CycloneDX/specification", "type": "standard" }
+          ], "children": [] },
+          { "id": "ai-governance.gen-code", "zh": "AI 生成代码的合规与治理", "summary": "生成结果的许可证风险、训练数据来源、归属与人工评审责任。", "status": "seed", "resources": [], "children": [] },
+          { "id": "ai-governance.sovereignty", "zh": "数字主权与韧性", "summary": "降低单一供应商依赖，保持关键技术与数据的可控、可审计与可持续协作能力。", "status": "curated", "resources": [
+            { "title": "OSPO Alliance Q3 2026 Update（Digital Sovereignty & Resilience）", "url": "https://ospo-alliance.org/news/20261017_quarterly_q3_update_recap", "type": "report" }
+          ], "children": [] },
+          { "id": "ai-governance.agent", "zh": "面向 Agent 的知识基础设施", "summary": "结构化本体、稳定 ID、llms.txt 与可引用出处，让 AI Agent 引用权威知识而非自行编造。", "status": "curated", "resources": [
+            { "title": "llmstxt.org 社区约定", "url": "https://llmstxt.org/", "type": "convention" }
+          ], "children": [] }
+        ]
+      },
+      {
+        "id": "participate",
+        "zh": "一起参与",
+        "summary": "关注组织与核心仓库、术语表、超级列表与官网，通过 Issue / Discussion / PR 参与共建。",
+        "status": "curated",
+        "resources": [
+          { "title": "OSKM GitHub Discussions", "url": "https://github.com/orgs/OpenSourceKM/discussions", "type": "community" },
+          { "title": "OSKM 官网：参与贡献", "url": "https://OpenSourceKM.github.io/#contribute", "type": "site" }
+        ],
+        "children": [
+          { "id": "participate.oskm", "zh": "关注 OSKM 项目", "status": "seed", "resources": [], "children": [] },
+          { "id": "participate.glossary", "zh": "开源术语表", "status": "seed", "resources": [], "children": [] },
+          { "id": "participate.list", "zh": "超级列表", "status": "seed", "resources": [], "children": [] }
+        ]
+      }
+    ]
+  }
+}
